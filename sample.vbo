@@ -1,0 +1,41 @@
+File created on 3/12/2013 @ 10:57
+
+[header]
+satellites
+time
+latitude
+longitude
+velocity kmh
+heading
+height
+vertical velocity kmh
+Event 1 time
+
+[channel units]
+
+[comments]
+Racelogic
+GPS Time offset by -16 seconds
+GPS Firmware :  4.0 Dec,05,2011 b2
+VB3i version 0002.0000 build 0057
+Serial Number : 00031752
+Log Rate (Hz) : 100.00
+Kalman Filter - OFF
+Gps Optimisation : High Dynamics
+This file was obtained from the URL below:
+https://en.racelogic.support/Knowledge_Base/.VBO_Files
+See also:
+https://web.archive.org/web/20260201064637/https://en.racelogic.support/Knowledge_Base/.VBO_Files
+
+[module information]
+
+[column names]
+sats time lat long velocity heading height vert-vel event-1
+
+[data]
+019 105633.680 +3119.37247163 +0059.48225769 000.153 218.05 +0155.06 +0000.03 0.000000
+019 105633.690 +3119.37247162 +0059.48225730 000.149 209.09 +0155.06 +0000.03 0.000000
+019 105633.700 +3119.37247189 +0059.48225665 000.112 197.16 +0155.06 +0000.07 0.000000
+019 105633.710 +3119.37247273 +0059.48225694 000.042 196.48 +0155.06 +0000.03 0.000000
+019 105633.720 +3119.37247231 +0059.48225709 000.007 160.13 +0155.06 -0000.03 0.000000
+019 105633.730 +3119.37247178 +0059.48225646 000.037 106.98 +0155.06 -0000.06 0.000000

@@ -13,7 +13,7 @@ It will perform a couple of conversions on the data:
     - lat_deg
     - long_deg 
 
-Initially, it was expected that vboxread would nede to do a wide variety of tasks, but we're now primarily using it to convert to CSV and then processing CSV files with other tools.
+Initially, it was expected that vboxread would need to do a wide variety of tasks, but we're now primarily using it to convert to CSV and then processing CSV files with other tools.
 
 ## Basic use
 
@@ -98,4 +98,4 @@ A simpler alternative is to build your virtualenv allowing access to the system 
 Some information available [here][1].
 
 
-[1]: https://racelogic.support/01VBOX_Automotive/01VBOX_data_loggers/VBOX_3i_Range/Knowledge_base/VBO_file_format
+[1]: https://en.racelogic.support/Knowledge_Base/.VBO_Files
